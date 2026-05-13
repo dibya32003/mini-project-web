@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stunning Card</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="jquery-3.7.1.js"></script>
+    <script>
+        $(document).ready(function(){
+            $(".i1").click(function(){
+                $(".i1").css("width", "445px").siblings().css("width", "65px");
+                $(".i1 .c1").css("display", "block");
+                $(".c2, .c3, .c4").css("display", "none");
+            });
+            $(".i2").click(function(){
+                $(".i2").css("width", "445px").siblings().css("width", "65px");
+                $(".i2 .c2").css("display", "block");
+                $(".c1, .c3, .c4").css("display", "none");
+            });
+            $(".i3").click(function(){
+                $(".i3").css("width", "445px").siblings().css("width", "65px");
+                $(".i3 .c3").css("display", "block");
+                $(".c1, .c2, .c4").css("display", "none");
+            });
+            $(".i4").click(function(){
+                $(".i4").css("width", "445px").siblings().css("width", "65px");
+                $(".i4 .c4").css("display", "block");
+                $(".c1, .c2, .c3").css("display", "none");
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="main">
+        <div class="item i1">
+            <img src="Image/galaxy.jpg">
+            <div class="des c1">
+                <p><span class="topic">Galaxy<br></span>
+                A galaxy is a system of stars, stellar remnants, interstellar gas, dust, and dark matter bound together by gravity.</p>
+            </div>
+        </div>
+        <div class="item i2">
+            <img src="Image/black hole.jpg">
+            <div class="des c2">
+                <p><span class="topic">Black Hole<br></span>
+                A black hole is a region of spacetime where gravity is so strong that, not even light and other electromagnetic waves, is able to escape it.</p>
+            </div>
+        </div>
+        <div class="item i3">
+            <img src="Image/austronut.jpg">
+            <div class="des c3">
+                <p><span class="topic">Austronaut<br></span>
+                Indian astronauts, also known informally as Vyomanauts for indigenous missions by ISRO.</p>
+            </div>
+        </div>
+        <div class="item i4">
+            <img src="Image/elephant.jpg">
+            <div class="des c4">
+                <p><span class="topic">Elephant<br></span>
+                Elephants are the largest living land animals. Three living species: African bush elephant, African forest elephant and Asian elephant.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
